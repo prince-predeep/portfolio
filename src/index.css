@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f5f2eb;
+  --surface: #fcfbf7;
+  --surface-alt: #ebe6da;
+  --ink: #161614;
+  --ink-muted: #5a574f;
+  --ink-faint: #8c887d;
+  --border: #dad4c6;
+  --accent: #df4a26;
+  --accent-hover: #c53d1c;
+  --accent-soft: rgba(223, 74, 38, 0.1);
+  --emerald: #197b56;
+  --emerald-soft: rgba(25, 123, 86, 0.12);
+  --grid-dot: rgba(22, 22, 20, 0.075);
+}
+
+[data-theme="dark"] {
+  --bg: #0e1013;
+  --surface: #16191e;
+  --surface-alt: #1f232a;
+  --ink: #f1eee7;
+  --ink-muted: #a4a096;
+  --ink-faint: #6f6c64;
+  --border: #282d36;
+  --accent: #f16744;
+  --accent-hover: #ff7c5b;
+  --accent-soft: rgba(241, 103, 68, 0.14);
+  --emerald: #34c78d;
+  --emerald-soft: rgba(52, 199, 141, 0.14);
+  --grid-dot: rgba(241, 238, 231, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+  background-size: 24px 24px;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.font-serif-editorial {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+::selection {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-faint);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-enter {
+  animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
