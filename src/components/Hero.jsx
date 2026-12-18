@@ -87,7 +87,7 @@ export default function Hero() {
           <div className="w-full max-w-sm overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3 shadow-sm">
             <div className="overflow-hidden rounded-lg border border-[var(--border)] bg-white">
               <img
-                src="/images/prince-photo.jpg"
+                src={`${import.meta.env.BASE_URL}images/prince-photo.jpg`}
                 alt="Prince Predeep portrait"
                 className="aspect-square w-full object-cover object-top"
               />

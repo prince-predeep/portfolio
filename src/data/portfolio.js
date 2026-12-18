@@ -62,7 +62,7 @@ export const PROJECTS = [
     year: '2026',
     liveUrl: 'https://eq-well.vercel.app',
     stack: ['React', 'Vercel', 'Role-Based Dashboards', 'Analytics'],
-    image: '/images/eqwell-team.png',
+    image: `${import.meta.env.BASE_URL}images/eqwell-team.png`,
     imageCaption: 'Our 3-person team hacking together EqWell during Solve-A-Thon @ VIT Chennai.',
     summary:
       'A role-based student wellbeing ecosystem connecting students, wardens, counsellors, and parents—designed to shift campus mental health from reactive crisis response to early risk detection.',
@@ -109,7 +109,7 @@ export const PROJECTS = [
     year: '2026',
     liveUrl: 'https://prince-predeep.github.io/2048-Gesture-control',
     stack: ['React', 'MediaPipe', 'Web Audio API', 'GitHub Pages'],
-    image: '/images/2048-gesture.png',
+    image: `${import.meta.env.BASE_URL}images/2048-gesture.png`,
     imageCaption: 'Live MediaPipe webcam tracking alongside the 2048 board.',
     summary:
       'A tactile reimagining of 2048 playable via webcam hand swipes using real-time MediaPipe landmark tracking—alongside keyboard, touch swipe, four visual themes, undo, and synthesized sound effects.',
@@ -133,7 +133,7 @@ export const PROJECTS = [
     year: '2026',
     liveUrl: 'https://altair67-three.vercel.app/',
     stack: ['React', 'ISS Tracking', 'Interactive Star Map', 'Space Wiki'],
-    image: '/images/altair-ui.png',
+    image: `${import.meta.env.BASE_URL}images/altair-ui.png`,
     imageCaption: 'Altair dark-mode mission hub with live space news and sky tracking.',
     summary:
       'Built in 24 hours at ArcNight 2026 (Microcraft – Microsoft Innovations Club VITC) to make space feel immediate, personal, and interactive through mission storytelling, sky views, and minigames.',
